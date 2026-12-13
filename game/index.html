@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawnwater Angler — a dawn fishing game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #101c2a;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap { position: fixed; inset: 0; }
+  canvas {
+    display: block; width: 100vw; height: 100vh;
+    cursor: crosshair; touch-action: none; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Dawnwater Angler fishing game"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
